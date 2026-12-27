@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Ủ MKT Studio (Ủ Craft Coldbrew)</title>
+  <style>
+    :root {
+      --bg: #F6EFE4;
+      --card: #FFFCF6;
+      --ink: #3B2311;
+      --muted: #76583B;
+      --teal: #0D3843;
+      --border: #E5D5BA;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: 0 8px 28px rgba(59, 35, 17, 0.06);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: #fff;
+      background: var(--teal);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 6px; font-size: 26px; color: var(--ink); }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 24px; }
+    h2 {
+      font-size: 17px;
+      color: var(--teal);
+      margin: 24px 0 8px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--border);
+    }
+    p, li { font-size: 14.5px; }
+    ul { padding-left: 20px; }
+    a { color: var(--teal); font-weight: 600; }
+    .vi-box {
+      margin-top: 28px;
+      padding: 16px 18px;
+      background: #FBF4E4;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      font-size: 13.5px;
+    }
+    .footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="badge">Ủ Craft Coldbrew · Data Protection</span>
+    <h1>Privacy Policy</h1>
+    <div class="meta">Application: <strong>Ủ MKT Studio</strong> &nbsp;|&nbsp; Effective Date: December 27, 2026</div>
+
+    <h2>1. Overview</h2>
+    <p>
+      This Privacy Policy explains how <strong>Ủ Craft Coldbrew</strong> ("we", "our") collects, uses, stores,
+      and protects information when authorized administrators use <strong>Ủ MKT Studio</strong> to connect and publish
+      content to TikTok and other official social media channels.
+    </p>
+
+    <h2>2. Data We Collect via TikTok API</h2>
+    <p>When you authorize your TikTok account via TikTok Login Kit (OAuth 2.0), we access only the minimum data required:</p>
+    <ul>
+      <li><strong>Basic Profile Info (<code>user.info.basic</code>):</strong> TikTok Open ID, creator username/display name, and creator publishing capabilities (such as allowed privacy options) to identify the connected account in Ủ MKT Studio.</li>
+      <li><strong>OAuth Tokens:</strong> Access Token and Refresh Token issued by TikTok, used strictly to authenticate scheduled video uploads and keep the connection active automatically.</li>
+      <li><strong>Publishing Permissions (<code>video.upload</code>, <code>video.publish</code>):</strong> Used exclusively to upload and publish brand-approved videos and captions from our Google Drive workspace to your connected TikTok account at the scheduled time.</li>
+    </ul>
+
+    <h2>3. How We Use Your Data</h2>
+    <ul>
+      <li>Display the connected TikTok account name and supported privacy/interaction options in the Ủ MKT Studio dashboard.</li>
+      <li>Automatically upload and publish approved scheduled videos to TikTok via the Content Posting API.</li>
+      <li>Automatically refresh expiring OAuth access tokens and record basic publish status logs (success/error timestamps and published post URLs).</li>
+      <li>We <strong>never</strong> sell, rent, share, or disclose your TikTok data or tokens to third parties, advertisers, or data brokers.</li>
+    </ul>
+
+    <h2>4. Data Storage &amp; Security</h2>
+    <p>
+      All TikTok OAuth tokens and client secrets are stored strictly server-side in Google Apps Script
+      <code>PropertiesService</code> protected by administrator authentication. Tokens are never exposed in client-side source code
+      or public spreadsheets. All API communications with TikTok use HTTPS encryption.
+    </p>
+
+    <h2>5. Data Retention, Revocation &amp; Deletion</h2>
+    <ul>
+      <li>OAuth tokens are retained only while the TikTok integration remains active.</li>
+      <li>You can revoke Ủ MKT Studio's access at any time in the TikTok mobile app under <em>Settings and privacy → Security &amp; permissions → Apps and services permissions</em>.</li>
+      <li>You can also clear stored tokens inside Ủ MKT Studio or request complete deletion of stored configuration data by emailing <a href="mailto:thuyhoang.forwork@gmail.com">thuyhoang.forwork@gmail.com</a>. Deletion requests are fulfilled within 7 business days.</li>
+    </ul>
+
+    <h2>6. Contact Us</h2>
+    <p>
+      <strong>Ủ Craft Coldbrew</strong><br />
+      No. 7, Lane 7, Thai Thinh Street, Dong Da District, Hanoi, Vietnam<br />
+      Email: <a href="mailto:thuyhoang.forwork@gmail.com">thuyhoang.forwork@gmail.com</a>
+    </p>
+
+    <div class="vi-box">
+      <strong>Tóm tắt tiếng Việt:</strong> Ủ MKT Studio chỉ thu thập thông tin tối thiểu từ TikTok OAuth (<code>user.info.basic</code>,
+      <code>video.upload</code>, <code>video.publish</code> và cặp Access/Refresh Token) để hiển thị tên kênh và tự động đăng các video
+      đã duyệt đúng lịch. Toàn bộ Token được mã hóa/lưu riêng trên server Google Apps Script, không chia sẻ cho bên thứ ba và có thể thu hồi/xóa bất cứ lúc nào.
+    </div>
+
+    <div class="footer">
+      <span>© 2026 Ủ Craft Coldbrew</span>
+      <span>
+        <a href="./terms.html">Terms of Service</a> ·
+        <a href="./">Ủ MKT Studio</a>
+      </span>
+    </div>
+  </main>
+</body>
+</html>
