@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TikTok OAuth Callback — Ủ MKT Studio</title>
+  <style>
+    :root {
+      --bg: #F6EFE4;
+      --card: #FFFCF6;
+      --ink: #3B2311;
+      --muted: #76583B;
+      --teal: #0D3843;
+      --green: #1D6B3B;
+      --red: #C24136;
+      --amber: #B3680C;
+      --border: #E5D5BA;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      width: 100%;
+      max-width: 600px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px 24px;
+      box-shadow: 0 10px 30px rgba(59, 35, 17, 0.08);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: #fff;
+      background: var(--teal);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 8px; font-size: 22px; }
+    .sub { margin: 0 0 18px; font-size: 14px; color: var(--muted); }
+    .status {
+      padding: 12px 14px;
+      border-radius: 14px;
+      font-size: 13.5px;
+      font-weight: 600;
+      margin-bottom: 16px;
+      border: 1px solid var(--border);
+      background: #FBF4E4;
+    }
+    .status.ok { background: #E9F7EF; border-color: #9BD4B1; color: var(--green); }
+    .status.warn { background: #FFF5E2; border-color: #DF8B24; color: var(--amber); }
+    .status.err { background: #FDECEC; border-color: #E8A5A0; color: var(--red); }
+    label { display: block; font-size: 12.5px; font-weight: 700; margin-bottom: 6px; color: var(--muted); }
+    textarea {
+      width: 100%;
+      min-height: 76px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #fff;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.5px;
+      color: var(--ink);
+      resize: vertical;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    button, a.btn {
+      appearance: none;
+      border: 0;
+      border-radius: 12px;
+      padding: 11px 16px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-primary { background: var(--teal); color: #fff; }
+    .btn-green { background: var(--green); color: #fff; }
+    .btn-soft { background: #F2E6D6; color: var(--ink); }
+    .meta-box {
+      margin-top: 16px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: #FBF4E4;
+      border: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    code {
+      background: rgba(13, 56, 67, 0.08);
+      padding: 2px 5px;
+      border-radius: 6px;
+      font-size: 12px;
+      color: var(--teal);
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="badge">🎵 Ủ MKT Studio · TikTok OAuth</span>
+    <h1 id="title">Đang nhận mã ủy quyền TikTok...</h1>
+    <p class="sub" id="subtitle">Trang tự động đọc mã <code>code</code> từ TikTok để bạn không cần dùng Terminal hay Postman.</p>
+
+    <div id="status-box" class="status">Đang kiểm tra tham số callback...</div>
+
+    <div id="code-section" style="display:none;">
+      <label for="oauth-code">Mã ủy quyền TikTok (OAuth Code — tự động giải mã sẵn):</label>
+      <textarea id="oauth-code" readonly></textarea>
+      <div class="actions">
+        <button type="button" id="btn-copy" class="btn-primary">📋 Copy Mã OAuth</button>
+        <a id="btn-open-hub" class="btn btn-green" href="./">🚀 Quay lại Ủ MKT Studio</a>
+      </div>
+      <div class="meta-box" id="meta-info"></div>
+    </div>
+
+    <div id="empty-section" style="display:none;">
+      <div class="meta-box">
+        Đây là địa chỉ <strong>Redirect URI</strong> chính thức của Ủ MKT Studio:<br />
+        <code id="self-uri"></code><br /><br />
+        Hãy dán đúng đường link này vào mục <strong>Login Kit → Web → Redirect URI</strong> trên
+        <a href="https://developers.tiktok.com" target="_blank" rel="noopener">developers.tiktok.com</a>,
+        sau đó bấm nút <strong>🔗 Cấp quyền TikTok (1-Click)</strong> ngay trong Ủ MKT Studio.
+      </div>
+      <div class="actions">
+        <button type="button" id="btn-copy-uri" class="btn-soft">📋 Copy Redirect URI</button>
+        <a class="btn btn-primary" href="./">← Mở Ủ MKT Studio</a>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      const code = params.get("code") || "";
+      const scopes = params.get("scopes") || "";
+      const state = params.get("state") || "";
+      const err = params.get("error") || "";
+      const errDesc = params.get("error_description") || "";
+      const selfUri = window.location.origin + window.location.pathname;
+
+      const titleEl = document.getElementById("title");
+      const statusEl = document.getElementById("status-box");
+      const codeSec = document.getElementById("code-section");
+      const emptySec = document.getElementById("empty-section");
+      const codeTa = document.getElementById("oauth-code");
+      const metaEl = document.getElementById("meta-info");
+      const selfUriEl = document.getElementById("self-uri");
+      if (selfUriEl) selfUriEl.textContent = selfUri;
+
+      if (err) {
+        titleEl.textContent = "❌ Ủy quyền TikTok chưa thành công";
+        statusEl.className = "status err";
+        statusEl.textContent = "TikTok trả về lỗi: " + err + (errDesc ? " — " + errDesc : "");
+        emptySec.style.display = "block";
+        return;
+      }
+
+      if (!code) {
+        titleEl.textContent = "Redirect URI sẵn sàng cho TikTok OAuth";
+        statusEl.className = "status";
+        statusEl.textContent = "Chưa có tham số ?code= trên URL. Trang này sẽ tự nhận mã ngay khi bạn bấm Ủy quyền từ Ủ MKT Studio.";
+        emptySec.style.display = "block";
+        document.getElementById("btn-copy-uri").addEventListener("click", function () {
+          navigator.clipboard.writeText(selfUri).then(function () {
+            document.getElementById("btn-copy-uri").textContent = "✅ Đã copy Redirect URI!";
+          });
+        });
+        return;
+      }
+
+      const scopeList = scopes.split(/[,\s]+/).map(function (s) { return s.trim(); }).filter(Boolean);
+      const hasPublish = scopeList.indexOf("video.publish") !== -1;
+
+      codeSec.style.display = "block";
+      codeTa.value = code;
+
+      let sentToOpener = false;
+      try {
+        if (window.opener && !window.opener.closed) {
+          window.opener.postMessage({
+            type: "UCRAFT_TIKTOK_OAUTH_CODE",
+            code: code,
+            scopes: scopes,
+            state: state,
+            redirectUri: selfUri
+          }, "*");
+          sentToOpener = true;
+        }
+      } catch (_) {}
+
+      if (hasPublish) {
+        titleEl.textContent = "✅ Đã nhận mã TikTok (Có quyền Đăng thẳng!)";
+        statusEl.className = "status ok";
+        statusEl.textContent = sentToOpener
+          ? "✅ Đã tự động gửi mã sang tab Ủ MKT Studio! Bạn có thể quay lại tab Ủ MKT Studio (hoặc copy mã bên dưới nếu cần)."
+          : "✅ Đã có đủ quyền video.publish! Bấm 'Copy Mã OAuth' bên dưới rồi dán vào ô 'Mã OAuth từ trang Callback' trong Ủ MKT Studio → bấm '⚡ Đổi & Lưu Token'.";
+      } else {
+        titleEl.textContent = "⚠️ Đã nhận mã TikTok (Chưa thấy video.publish)";
+        statusEl.className = "status warn";
+        statusEl.textContent = "⚠️ Các quyền được cấp hiện là: " + (scopes || "(trống)") + ". Nếu bạn muốn Đăng thẳng trực tiếp, hãy kiểm tra lại mục Content Posting API → Direct Post & Scope video.publish trên developers.tiktok.com.";
+      }
+
+      metaEl.innerHTML =
+        "<strong>Quyền (scopes) đã cấp:</strong> <code>" + (scopes || "không rõ") + "</code><br/>" +
+        "<strong>Redirect URI:</strong> <code>" + selfUri + "</code><br/>" +
+        "<em>Lưu ý: Mã OAuth chỉ dùng được 1 lần và có hiệu lực vài phút — hãy dán vào Ủ MKT Studio ngay.</em>";
+
+      document.getElementById("btn-copy").addEventListener("click", function () {
+        navigator.clipboard.writeText(code).then(function () {
+          document.getElementById("btn-copy").textContent = "✅ Đã copy mã! Dán vào Ủ MKT Studio";
+        }).catch(function () {
+          codeTa.select();
+          document.execCommand("copy");
+          document.getElementById("btn-copy").textContent = "✅ Đã copy mã!";
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
