@@ -2,14 +2,384 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ủ Craft Coldbrew — Menu &amp; Đặt Hàng</title>
-  <style>
-    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #F2EAE0; }
-    iframe { width: 100%; height: 100%; border: 0; display: block; }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Ủ Craft Coldbrew — Menu &amp; Đặt Hàng Qua Zalo</title>
+  <meta name="description" content="Ủ Craft Coldbrew — Cà phê ủ lạnh thủ công, trà sữa, trà hoa quả, matcha &amp; sữa chua tại Thái Thịnh, Hà Nội. Chọn món trực tiếp và gửi đơn nhanh qua Zalo Ủ." />
+  <link rel="icon" href="assets/logo-cup.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Montserrat:wght@700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <iframe src="https://script.google.com/macros/s/AKfycbyJaqMPpTEJwTgF_dz8KOr8wEP8_cSF0mAYFLBPDw5zhg71uPLm-3-H43Tvi2_MPMrNEg/exec?page=bio" allow="clipboard-read; clipboard-write" allowfullscreen></iframe>
+  <div class="app-shell" id="top">
+
+    <!-- 1. TOP BRAND HEADER -->
+    <header class="top-header">
+      <a href="#top" class="brand-lockup" aria-label="Ủ Craft Coldbrew Trang chủ">
+        <img src="assets/logo-cup.png" alt="Logo Ủ Craft Coldbrew" class="brand-cup" />
+        <div class="brand-text">
+          <span class="brand-name">Ủ Craft Coldbrew</span>
+          <span class="brand-sub">Good things, take time.</span>
+        </div>
+      </a>
+
+      <div class="header-actions">
+        <span id="open-status-badge" class="status-pill" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="open-status-text">8:30–19:00</span>
+        </span>
+        <button type="button" id="btn-open-poster" class="icon-pill-btn" title="Xem bảng menu ảnh gốc">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+            <line x1="7" y1="8" x2="17" y2="8"></line>
+            <line x1="7" y1="12" x2="17" y2="12"></line>
+            <line x1="7" y1="16" x2="13" y2="16"></line>
+          </svg>
+          <span>Menu ảnh</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- 2. HERO ASYMMETRIC SPLIT CAROUSEL -->
+      <section class="hero-section" aria-label="Nổi bật nhà Ủ">
+        <div class="hero-viewport" id="hero-viewport">
+          <div class="hero-track" id="hero-track">
+
+            <!-- Slide 1: Seasonal Biscoff -->
+            <article class="hero-slide">
+              <div class="hero-copy">
+                <span class="hero-eyebrow">Mới lên menu · T12</span>
+                <h1 class="hero-headline">MÙA NÀY UỐNG GÌ?</h1>
+                <div class="hero-drink-title">Hồng Trà &amp; Latte Biscoff</div>
+                <p class="hero-desc">Bánh quy caramel Biscoff kết hợp hồng trà sữa hoặc latte — có phục vụ nóng ấm tay.</p>
+                <button type="button" class="hero-cta" data-jump-cat="new">
+                  <span>CHỌN MÓN NGAY</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+              </div>
+              <div class="hero-visual">
+                <div class="hero-photo-frame">
+                  <img src="https://huawei-food-cms.grab.com/compressed_webp/items/url-e7607fb2/photo/88aac6caf9adee46.webp" alt="Hồng Trà Biscoff Ủ Craft Coldbrew" referrerpolicy="no-referrer" />
+                </div>
+              </div>
+            </article>
+
+            <!-- Slide 2: Cold Brew Nóng -->
+            <article class="hero-slide hero-slide--dark">
+              <div class="hero-copy">
+                <span class="hero-eyebrow">Phiên bản ấm tay</span>
+                <h2 class="hero-headline">COLD BREW NÓNG</h2>
+                <div class="hero-drink-title">Lam Quất · Rose Tây · Ủ Chanh</div>
+                <p class="hero-desc">Cà phê ủ lạnh thủ công pha bản nóng — giữ trọn hương trái cây, giá như bản lạnh.</p>
+                <button type="button" class="hero-cta" data-jump-cat="coldbrew">
+                  <span>XEM COLD BREW</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+              </div>
+              <div class="hero-visual">
+                <div class="hero-photo-frame">
+                  <img src="https://huawei-food-cms.grab.com/compressed_webp/items/url-5c31760c/photo/a3f376394c8806a2.webp" alt="Cold Brew Nóng Rose Tây" referrerpolicy="no-referrer" />
+                </div>
+              </div>
+            </article>
+
+            <!-- Slide 3: Brand & Takeaway -->
+            <article class="hero-slide">
+              <div class="hero-copy">
+                <span class="hero-eyebrow">Good things, take time</span>
+                <h2 class="hero-headline">ẤP Ủ, LÊN MEN TỪNG VỊ (ĐỜI)</h2>
+                <div class="hero-drink-title">Chọn món, gửi đơn qua Zalo</div>
+                <p class="hero-desc">Ủ chuẩn bị sẵn để cậu ghé Thái Thịnh lấy hoặc đặt giao quanh khu vực.</p>
+                <a href="#menu" class="hero-cta">
+                  <span>XEM THỰC ĐƠN</span>
+                  <span aria-hidden="true">↓</span>
+                </a>
+              </div>
+              <div class="hero-visual">
+                <div class="hero-photo-frame">
+                  <img src="assets/hero-craft.jpg" alt="Ủ Craft Coldbrew chai thủy tinh và ly cold brew" />
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <div class="hero-dots" id="hero-dots" role="tablist" aria-label="Chuyển slide giới thiệu">
+          <button type="button" class="hero-dot active" data-hero-dot="0" aria-label="Slide 1"></button>
+          <button type="button" class="hero-dot" data-hero-dot="1" aria-label="Slide 2"></button>
+          <button type="button" class="hero-dot" data-hero-dot="2" aria-label="Slide 3"></button>
+        </div>
+      </section>
+
+      <!-- 3. SIGNATURE 3-DRINK FANNED SHOWCASE -->
+      <section class="signature-section" id="signature" aria-label="Ủ's Signature">
+        <h2 class="section-sparkle-heading">
+          <span class="sparkle-mark" aria-hidden="true">✦</span>
+          <span>Ủ's Signature</span>
+          <span class="sparkle-mark" aria-hidden="true">✦</span>
+        </h2>
+
+        <div class="sig-stage" id="sig-stage">
+          <div class="sig-halo" aria-hidden="true"></div>
+          <!-- Rendered dynamically by app.js -->
+        </div>
+
+        <div class="sig-info" id="sig-info"></div>
+
+        <div class="sig-controls">
+          <button type="button" id="sig-prev" class="circle-arrow-btn" aria-label="Món trước">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+          <div class="sig-dots" id="sig-dots"></div>
+          <button type="button" id="sig-next" class="circle-arrow-btn" aria-label="Món tiếp theo">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- 4. MOOD / DRINK FINDER CARD -->
+      <section class="mood-section" aria-label="Gợi ý đồ uống">
+        <div class="mood-card">
+          <div class="mood-top">
+            <div>
+              <h2 class="mood-heading">Hôm nay cậu chưa biết uống gì?</h2>
+              <p class="mood-sub">Nói nhỏ gu của cậu lúc này, để Ủ gợi ý vài ly hợp vị rồi đặt luôn qua Zalo nhé.</p>
+            </div>
+            <img src="assets/mascot-ivory.png" alt="Linh vật nhà Ủ đang uống cold brew" class="mood-mascot" />
+          </div>
+          <button type="button" id="btn-open-mood" class="mood-cta">Gợi ý vị hợp gu cho cậu</button>
+        </div>
+      </section>
+
+      <!-- 5. STORE & QUICK CHANNELS CARD -->
+      <section class="store-section" id="channels" aria-label="Thông tin quán và kênh đặt hàng">
+        <div class="store-card">
+          <div class="store-header">
+            <div class="store-title-wrap">
+              <div class="store-eyebrow">Ghé quán hoặc đặt mang đi</div>
+              <h2 class="store-name">Ủ Craft Coldbrew · Thái Thịnh</h2>
+              <p class="store-address">Số 7, ngõ 7, Thái Thịnh, Đống Đa, Hà Nội · 8:30 – 19:00</p>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=So+7+ngo+7+Thai+Thinh+Dong+Da+Ha+Noi" target="_blank" rel="noopener" class="store-map-btn" aria-label="Mở Google Maps chỉ đường tới quán" title="Chỉ đường Google Maps">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+          </div>
+
+          <div class="quick-links-row">
+            <a href="https://zalo.me/1175998936799467639" target="_blank" rel="noopener" class="quick-link-pill quick-link-pill--primary">
+              <span>💬 Zalo Ủ</span>
+            </a>
+            <a href="https://food.grab.com/vn/vi/restaurant/%E1%BB%A7-craft-cold-brew-c%C3%A0-ph%C3%AA-matcha-tr%C3%A0-th%C3%A1i-th%E1%BB%8Bnh-delivery/5-C8A2MFCCNP5KUA" target="_blank" rel="noopener" class="quick-link-pill">
+              <span>🛵 GrabFood</span>
+            </a>
+            <a href="tel:0398931107" class="quick-link-pill">
+              <span>📞 Gọi quán</span>
+            </a>
+          </div>
+
+          <div class="delivery-strip">
+            <span class="delivery-label">App khác (chạm để copy tên quán):</span>
+            <button type="button" class="delivery-chip" data-copy-app="ShopeeFood">ShopeeFood</button>
+            <button type="button" class="delivery-chip" data-copy-app="beFood">beFood</button>
+            <button type="button" class="delivery-chip" data-copy-app="GreenSM">GreenSM</button>
+            <button type="button" class="delivery-chip" data-copy-app="OneU">OneU</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. TWO-COLUMN SPLIT MENU (LERTERMER SIGNATURE LAYOUT) -->
+      <section class="menu-section" id="menu" aria-label="Thực đơn đặt hàng">
+        <div class="menu-top-bar">
+          <div class="menu-heading-row">
+            <h2 class="menu-heading">MENU</h2>
+            <span id="menu-count-note" class="menu-count-note">Chọn món → Đẩy đơn Zalo</span>
+          </div>
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            </span>
+            <input id="menu-search" type="search" class="search-input" placeholder="Tìm món (VD: Yuzu, Biscoff, Rose Tây, Matcha...)" autocomplete="off" />
+            <button type="button" id="menu-search-clear" class="search-clear" aria-label="Xóa tìm kiếm">✕</button>
+          </div>
+        </div>
+
+        <div class="menu-split">
+          <nav class="menu-sidebar" id="menu-sidebar" aria-label="Danh mục thực đơn"></nav>
+          <div class="menu-feed" id="menu-feed"></div>
+        </div>
+
+        <div class="menu-note-banner">
+          Một số món phục vụ <strong>Nóng / Đá</strong> · <strong>Có điều chỉnh độ ngọt</strong>. Bấm vào từng món để chọn size, topping &amp; ghi chú nhé.
+        </div>
+      </section>
+
+      <!-- 7. BRAND PHILOSOPHY -->
+      <section class="story-banner" aria-label="Triết lý nhà Ủ">
+        <h2 class="two-tone-heading">
+          GOOD THINGS.<br /><span>TAKE TIME.</span>
+        </h2>
+        <div class="story-quote-card">
+          <img src="assets/mascot.jpg" alt="Ủ Craft Coldbrew — Good Things Take Time" class="story-mascot" />
+          <div>
+            <p class="story-quote">“Ủ là những thứ cần thời gian để trở nên tròn vị — giữa ngày nhiều việc, cho mình một khoảng nghỉ vừa đủ rồi đi tiếp.”</p>
+            <div class="story-caption">Ủ Craft Coldbrew · Thái Thịnh, Hà Nội</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 8. ROUNDED-TOP DEEP TEAL FOOTER -->
+    <footer class="site-footer">
+      <img src="assets/logo-horizontal-ivory.png" alt="Ủ Craft Cold Brew Since 2025" class="footer-logo" />
+
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-col-title">Đặt hàng nhanh</h3>
+          <ul class="footer-list">
+            <li><a href="#menu">Thực đơn đặt qua Zalo</a></li>
+            <li><a href="https://zalo.me/1175998936799467639" target="_blank" rel="noopener">Nhắn trực tiếp Zalo Ủ ↗</a></li>
+            <li><a href="https://food.grab.com/vn/vi/restaurant/%E1%BB%A7-craft-cold-brew-c%C3%A0-ph%C3%AA-matcha-tr%C3%A0-th%C3%A1i-th%E1%BB%8Bnh-delivery/5-C8A2MFCCNP5KUA" target="_blank" rel="noopener">Gian hàng GrabFood ↗</a></li>
+            <li><a href="tel:0398931107">Hotline: 0398 931 107</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Kênh của Ủ</h3>
+          <ul class="footer-list">
+            <li><a href="https://www.facebook.com/U.Craft.Coldbrew" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.instagram.com/u.craft.coldbrew" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.threads.net/@u.craft.coldbrew" target="_blank" rel="noopener">Threads</a></li>
+            <li><a href="https://www.tiktok.com/@ucraftcoldbrew" target="_blank" rel="noopener">TikTok</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-meta">
+        <div><strong>Ủ Craft Coldbrew</strong> · Số 7, ngõ 7, Thái Thịnh, Đống Đa, Hà Nội</div>
+        <div>Giờ mở cửa: 8:30 – 19:00 · Không gian nhỏ tầng 3 đón khách 8:30 – 18:30</div>
+        <div style="margin-top: 8px; opacity: 0.72;">© 2026 Ủ Craft Coldbrew. Good things, take time.</div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- PERSISTENT FLOATING CHROME: CART FAB + PILL BOTTOM NAV -->
+  <div class="floating-chrome">
+    <div class="cart-bar-wrap">
+      <button type="button" id="cart-fab" class="cart-fab is-empty" aria-label="Mở giỏ hàng đặt qua Zalo">
+        <span class="cart-fab-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span id="cart-fab-badge" class="cart-fab-badge" style="display:none;">0</span>
+        </span>
+        <span id="cart-fab-summary" class="cart-fab-summary" style="display:none;">
+          <span class="cart-fab-label">Gửi đơn Zalo</span>
+          <span id="cart-fab-total" class="cart-fab-total">0đ</span>
+        </span>
+      </button>
+    </div>
+
+    <nav class="bottom-nav" aria-label="Điều hướng nhanh">
+      <button type="button" class="nav-tab active" data-nav="top">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"></path><path d="M5 9.5V20h14V9.5"></path></svg>
+        <span>Trang chủ</span>
+      </button>
+      <button type="button" class="nav-tab" data-nav="menu">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line></svg>
+        <span>Thực đơn</span>
+      </button>
+      <button type="button" class="nav-tab" data-nav="cart">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+        <span id="nav-cart-label">Đặt Zalo</span>
+      </button>
+      <button type="button" class="nav-tab" data-nav="channels">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+        <span>Quán &amp; Kênh</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- MODAL 1: ITEM CUSTOMIZATION SHEET -->
+  <div id="item-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="item-modal-title">
+    <div class="sheet-panel">
+      <div class="sheet-scroll" id="item-modal-scroll"></div>
+      <div class="sheet-footer" id="item-modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: CART & ZALO ORDER PUSH SHEET -->
+  <div id="cart-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="cart-modal-title">
+    <div class="sheet-panel">
+      <div class="sheet-header-bar">
+        <h2 id="cart-modal-title" class="sheet-header-title">Giỏ hàng &amp; Đặt qua Zalo</h2>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <button type="button" id="btn-clear-cart" class="copy-mini-btn" style="display:none;">Xóa hết</button>
+          <button type="button" class="round-ctrl-btn" data-close-modal aria-label="Đóng giỏ hàng">✕</button>
+        </div>
+      </div>
+      <div class="sheet-scroll" id="cart-modal-body"></div>
+      <div class="cart-footer-stack" id="cart-modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: MOOD / DRINK FINDER -->
+  <div id="mood-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="mood-modal-title">
+    <div class="sheet-panel">
+      <div class="sheet-header-bar">
+        <h2 id="mood-modal-title" class="sheet-header-title">Hôm nay cậu muốn gu nào?</h2>
+        <button type="button" class="round-ctrl-btn" data-close-modal aria-label="Đóng gợi ý">✕</button>
+      </div>
+      <div class="sheet-scroll">
+        <div class="cart-body">
+          <div class="mood-options-grid" id="mood-options-grid">
+            <button type="button" class="mood-choice-btn active" data-mood="fresh">
+              <span class="mood-choice-title">🍊 Cold Brew trái cây</span>
+              <span class="mood-choice-sub">Mát, thơm trái cây &amp; hoa</span>
+            </button>
+            <button type="button" class="mood-choice-btn" data-mood="warm">
+              <span class="mood-choice-title">☕ Ấm tay (Có nóng)</span>
+              <span class="mood-choice-sub">Cold Brew nóng, Biscoff, Cacao</span>
+            </button>
+            <button type="button" class="mood-choice-btn" data-mood="bold">
+              <span class="mood-choice-title">🤎 Gu cà phê phin</span>
+              <span class="mood-choice-sub">Phin Muối, Phin Nâu, Bạc Xỉu</span>
+            </button>
+            <button type="button" class="mood-choice-btn" data-mood="nocoffee">
+              <span class="mood-choice-title">🍵 Trà, Matcha &amp; Sữa chua</span>
+              <span class="mood-choice-sub">Gạo Rang, Hoa Trà, Matcha</span>
+            </button>
+          </div>
+          <div class="mood-results" id="mood-results"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 4: OFFICIAL MENU POSTER LIGHTBOX -->
+  <div id="poster-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="poster-modal-title">
+    <div class="sheet-panel">
+      <div class="sheet-header-bar">
+        <h2 id="poster-modal-title" class="sheet-header-title">Bảng Menu Ảnh Gốc — Ủ Craft Coldbrew</h2>
+        <button type="button" class="round-ctrl-btn" data-close-modal aria-label="Đóng ảnh menu">✕</button>
+      </div>
+      <div class="sheet-scroll">
+        <div style="padding: 14px; background: #0D3843;">
+          <img src="assets/menu-poster.jpg" alt="Bảng Menu chính thức của Ủ Craft Coldbrew" class="poster-img" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GLOBAL TOAST -->
+  <div id="toast-bar" class="toast-bar" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
 </body>
 </html>
