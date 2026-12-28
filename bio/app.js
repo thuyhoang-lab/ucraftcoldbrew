@@ -898,6 +898,9 @@
       ? formatVnd(totals.totalAmount) + (totals.hasPreorder ? " (+ món đặt trước)" : "")
       : "Báo giá qua Zalo (món đặt trước)";
     lines.push("Tạm tính: " + sumLabel + " (" + totals.totalCount + " món)");
+    if (customer.mode === "delivery") {
+      lines.push("Phí ship: Ủ sẽ báo lại sau khi kiểm tra phí giao hàng");
+    }
     lines.push("Hình thức: " + (customer.mode === "pickup" ? "Ghé quán Thái Thịnh lấy" : "Giao hàng"));
 
     if (customer.name.trim()) lines.push("Tên: " + customer.name.trim());
@@ -1028,10 +1031,23 @@
       ? formatVnd(totals.totalAmount) + (totals.hasPreorder ? "+" : "")
       : "Đặt trước";
 
+    const shipHtml = customer.mode === "delivery"
+      ? '<div class="cart-ship-row">' +
+          '<span>Phí ship</span>' +
+          '<span class="cart-ship-note">Ủ sẽ báo lại sau khi kiểm tra phí giao hàng</span>' +
+        '</div>'
+      : '<div class="cart-ship-row">' +
+          '<span>Nhận tại quán</span>' +
+          '<span class="cart-ship-note cart-ship-note--free">Không phí ship (Thái Thịnh)</span>' +
+        '</div>';
+
     footer.innerHTML =
-      '<div class="cart-totals-row">' +
-        '<span>Tạm tính (' + totals.totalCount + ' món)</span>' +
-        '<span class="cart-totals-price">' + sumStr + '</span>' +
+      '<div class="cart-totals-block">' +
+        '<div class="cart-totals-row">' +
+          '<span>Tạm tính (' + totals.totalCount + ' món)</span>' +
+          '<span class="cart-totals-price">' + sumStr + '</span>' +
+        '</div>' +
+        shipHtml +
       '</div>' +
       '<button type="button" id="btn-send-zalo" class="zalo-submit-btn">' +
         '<span>💬 Đặt hàng &amp; Đẩy đơn qua Zalo</span>' +

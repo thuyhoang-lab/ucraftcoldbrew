@@ -2134,6 +2134,12 @@ a {
   font-weight: 700;
 }
 
+.cart-totals-block {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
 .cart-totals-row {
   display: flex;
   align-items: center;
@@ -2147,6 +2153,25 @@ a {
   font-size: 18px;
   font-weight: 800;
   color: var(--teal);
+}
+
+.cart-ship-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+.cart-ship-note {
+  text-align: right;
+  font-weight: 600;
+  color: var(--amber);
+}
+
+.cart-ship-note--free {
+  color: var(--green-ok);
 }
 
 .zalo-submit-btn {
