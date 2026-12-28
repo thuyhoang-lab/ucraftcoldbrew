@@ -19,29 +19,26 @@
   const MENU_ITEMS = [
     { id: "hong-tra-biscoff", name: "Hồng Trà Biscoff", cat: "milktea", isNew: true, isHot: true, isSig: false, price: "40K", desc: "Hồng trà, sữa đặc, bánh quy caramel Biscoff", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-e7607fb2/photo/88aac6caf9adee46.webp" },
     { id: "latte-biscoff", name: "Latte Biscoff", cat: "phin", isNew: true, isHot: true, isSig: false, price: "55K", desc: "Cà phê, sữa tươi, bánh quy caramel Biscoff", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-375d6157/photo/64189fc465424031.webp" },
-    { id: "cb-nong-lam-quat", name: "Cold Brew Nóng · Lam Quất", cat: "coldbrew", isNew: true, isHot: true, hotOnly: true, isSig: false, price: "S 45K · M 49K", desc: "Cà phê ủ lạnh thủ công mix mứt Việt Quất — phiên bản nóng ấm tay (giá như bản lạnh)", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-b4b88d43/photo/ec76329f6b9e651c.webp" },
-    { id: "cb-nong-rose-tay", name: "Cold Brew Nóng · Rose Tây", cat: "coldbrew", isNew: true, isHot: true, hotOnly: true, isSig: false, price: "S 45K · M 49K", desc: "Cà phê ủ lạnh thủ công mix mứt dâu tây & hoa hồng — phiên bản nóng (giá như bản lạnh)", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-5c31760c/photo/a3f376394c8806a2.webp" },
-    { id: "cb-nong-u-chanh", name: "Cold Brew Nóng · Ủ Chanh", cat: "coldbrew", isNew: true, isHot: true, hotOnly: true, isSig: false, price: "S 45K · M 49K", desc: "Cà phê ủ lạnh thủ công mix chanh vàng ủ thủ công — phiên bản nóng (giá như bản lạnh)", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-fb4b68ec/photo/8d8a25ecf2d19d2e.webp" },
     { id: "may-chanh", name: "Mây Chanh", cat: "may", isNew: true, isHot: false, isSig: false, price: "55K", desc: "Cold Brew, syrup chanh vàng, kem chanh", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-6ceb4acc/photo/a9f980b123119992.webp" },
 
     { id: "u-nguyen", name: "Ủ Nguyên", cat: "coldbrew", isNew: false, isHot: false, isSig: false, price: "S 40K · M 45K", desc: "Cold Brew nguyên vị nhà Ủ", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-f32ae897/photo/b2ac89d20ee4be9a.webp" },
     { id: "yuzu-tinh", name: "Yuzu Tỉnh", cat: "coldbrew", isNew: false, isHot: false, isSig: true, price: "S 45K · M 49K", desc: "Cà phê ủ lạnh thủ công mix mứt Yuzu", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-e7d06041/photo/febb652ee216f435.webp" },
-    { id: "rose-tay", name: "Rose Tây", cat: "coldbrew", isNew: false, isHot: true, isSig: true, price: "S 45K · M 49K", desc: "Cà phê ủ lạnh thủ công mix mứt Dâu tây & Hoa hồng", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-b13907c4/photo/8d0d493860924c21.webp" },
-    { id: "suong-cam", name: "Sương Cam", cat: "coldbrew", isNew: false, isHot: true, isSig: false, price: "S 45K · M 49K", desc: "Cà phê ủ lạnh thủ công mix cam tươi", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-61493571/photo/f5a4a1a16290b829.webp" },
-    { id: "lam-quat", name: "Lam Quất", cat: "coldbrew", isNew: false, isHot: true, isSig: false, price: "S 45K · M 49K", desc: "Cà phê ủ lạnh thủ công mix mứt Việt Quất (không có quả quất nha)", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-bae61145/photo/3ded36ce4c864b9.webp" },
+    { id: "rose-tay", name: "Rose Tây", cat: "coldbrew", isNew: false, isHot: true, isSig: true, price: "S 45K · M 49K", desc: "Cà phê ủ lạnh thủ công mix mứt Dâu tây & Hoa hồng · Có phục vụ Nóng hoặc Đá", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-b13907c4/photo/8d0d493860924c21.webp", hotImg: "https://huawei-food-cms.grab.com/compressed_webp/items/url-5c31760c/photo/a3f376394c8806a2.webp" },
+    { id: "suong-cam", name: "Sương Cam", cat: "coldbrew", isNew: false, isHot: true, isSig: false, price: "S 45K · M 49K", desc: "Cà phê ủ lạnh thủ công mix cam tươi · Có phục vụ Nóng hoặc Đá", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-61493571/photo/f5a4a1a16290b829.webp" },
+    { id: "lam-quat", name: "Lam Quất", cat: "coldbrew", isNew: false, isHot: true, isSig: false, price: "S 45K · M 49K", desc: "Cà phê ủ lạnh thủ công mix mứt Việt Quất (không có quả quất nha) · Có phục vụ Nóng hoặc Đá", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-bae61145/photo/3ded36ce4c864b9.webp", hotImg: "https://huawei-food-cms.grab.com/compressed_webp/items/url-b4b88d43/photo/ec76329f6b9e651c.webp" },
     { id: "bong-buoi", name: "Bòng Bưởi", cat: "coldbrew", isNew: false, isHot: false, isSig: false, price: "S 45K · M 49K", desc: "Cà phê ủ lạnh thủ công mix mứt Bưởi Hồng và Tép Bưởi", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-5b6331c3/photo/a80e6d973682cdc0.webp" },
     { id: "oi-dao", name: "Ổi Đào (Theo mùa)", cat: "coldbrew", isNew: false, isHot: false, isSig: false, price: "S 45K · M 49K", desc: "Cà phê ủ lạnh thủ công kết hợp mứt ổi hồng và đào miếng", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-1172c6b5/photo/8163f9161a773404.webp" },
     { id: "nhiet-doi", name: "Nhiệt Đới · Dứa & Chanh Leo", cat: "coldbrew", isNew: false, isHot: false, isSig: false, price: "S 45K · M 49K", desc: "Cà phê ủ lạnh thủ công mix mứt dứa và chanh leo", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-05aeac2b/photo/2e077a13d65e7da7.webp" },
-    { id: "u-chanh", name: "Ủ Chanh · Chanh Vàng", cat: "coldbrew", isNew: false, isHot: true, isSig: false, price: "S 45K · M 49K", desc: "Cà phê ủ lạnh thủ công mix chanh vàng ủ thủ công", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-4f791ddc/photo/8733bbe3b2701af7.webp" },
+    { id: "u-chanh", name: "Ủ Chanh · Chanh Vàng", cat: "coldbrew", isNew: false, isHot: true, isSig: false, price: "S 45K · M 49K", desc: "Cà phê ủ lạnh thủ công mix chanh vàng ủ thủ công · Có phục vụ Nóng hoặc Đá", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-4f791ddc/photo/8733bbe3b2701af7.webp", hotImg: "https://huawei-food-cms.grab.com/compressed_webp/items/url-fb4b68ec/photo/8d8a25ecf2d19d2e.webp" },
     { id: "u-sau", name: "Ủ Sấu (Theo mùa)", cat: "coldbrew", isNew: false, isHot: false, isSig: false, price: "S 45K · M 49K", desc: "Cà phê ủ lạnh thủ công kết hợp sấu ủ thủ công", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-35c3cf06/photo/aea9e515661aef1c.webp" },
 
     { id: "phin-muoi", name: "Phin Muối", cat: "phin", isNew: false, isHot: true, isSig: false, price: "S 30K · M 35K", desc: "Cà phê phin truyền thống, sữa đặc, kem muối", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-e0417249/photo/177b2679b23b91c5.webp" },
-    { id: "phin-dam", name: "Phin Đậm", cat: "phin", isNew: false, isHot: false, isSig: false, price: "S 23K · M 28K", desc: "Cà phê phin truyền thống nguyên vị", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-86b496c0/photo/1d7286408a6ecafc.webp" },
-    { id: "phin-nau", name: "Phin Nâu", cat: "phin", isNew: false, isHot: false, isSig: false, price: "S 25K · M 30K", desc: "Cà phê phin truyền thống, sữa đặc", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-4573dd89/photo/7f511e9d52b17f7f.webp" },
-    { id: "bac-xiu", name: "Bạc Xỉu", cat: "phin", isNew: false, isHot: false, isSig: false, price: "S 30K · M 35K", desc: "Cà phê phin truyền thống, sữa tươi, sữa đặc", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-84c3a297/photo/16f33aa2ad647d52.webp" },
+    { id: "phin-dam", name: "Phin Đậm", cat: "phin", isNew: false, isHot: true, isSig: false, price: "S 23K · M 28K", desc: "Cà phê phin truyền thống nguyên vị", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-86b496c0/photo/1d7286408a6ecafc.webp" },
+    { id: "phin-nau", name: "Phin Nâu", cat: "phin", isNew: false, isHot: true, isSig: false, price: "S 25K · M 30K", desc: "Cà phê phin truyền thống, sữa đặc", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-4573dd89/photo/7f511e9d52b17f7f.webp" },
+    { id: "bac-xiu", name: "Bạc Xỉu", cat: "phin", isNew: false, isHot: true, isSig: false, price: "S 30K · M 35K", desc: "Cà phê phin truyền thống, sữa tươi, sữa đặc", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-84c3a297/photo/16f33aa2ad647d52.webp" },
 
     { id: "gao-rang", name: "Gạo Rang", cat: "milktea", isNew: false, isHot: true, isSig: true, price: "28K", desc: "Trà gạo rang, sữa đặc, bột sữa", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-411be624/photo/62c6af1fcc6d2687.webp" },
-    { id: "hoa-tra", name: "Hoa Trà", cat: "milktea", isNew: false, isHot: false, isSig: true, price: "40K", desc: "Trà oolong Camelia, kem Matcha, trân châu trắng", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-288f9669/photo/4a12c9052ecf725e.webp" },
+    { id: "hoa-tra", name: "Hoa Trà", cat: "milktea", isNew: false, isHot: true, isSig: true, price: "40K", desc: "Trà oolong Camelia, kem Matcha, trân châu trắng", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-288f9669/photo/4a12c9052ecf725e.webp" },
     { id: "oolong-nhai", name: "Oolong Nhài", cat: "milktea", isNew: false, isHot: true, isSig: false, price: "28K", desc: "Trà oolong nhài, sữa đặc", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-0fd7da96/photo/c86cc1a5416f1476.webp" },
     { id: "que-hoa-sua-dua", name: "Quế Hoa Sữa Dừa", cat: "milktea", isNew: false, isHot: false, isSig: false, price: "35K", desc: "Trà oolong quế hoa, sữa dừa, trân châu trắng", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-165723bc/photo/844e8aaf5f857db2.webp" },
 
@@ -53,7 +50,7 @@
     { id: "matcha-dau", name: "Matcha Dâu", cat: "matcha", isNew: false, isHot: false, isSig: false, price: "45K", desc: "Matcha Latte kết hợp mứt dâu", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-d9bde64c/photo/edcb83e27430fef2.webp" },
     { id: "matcha-xoai", name: "Matcha Xoài", cat: "matcha", isNew: false, isHot: false, isSig: false, price: "45K", desc: "Matcha Latte kết hợp mứt xoài", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-85b4d044/photo/fa59bbb955364da3.webp" },
     { id: "matcha-chanh-mat", name: "Matcha Chanh Mật", cat: "matcha", isNew: false, isHot: false, isSig: false, price: "45K", desc: "Matcha kết hợp syrup chanh vàng & mật ong", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-aef81aee/photo/98cdcc4260b3ffe4.webp" },
-    { id: "gao-xanh", name: "Gạo Xanh", cat: "matcha", isNew: false, isHot: false, isSig: false, price: "35K", desc: "Matcha kết hợp trà gạo rang", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-4c887d31/photo/98a9df79a8d8e63a.webp" },
+    { id: "gao-xanh", name: "Gạo Xanh", cat: "matcha", isNew: false, isHot: true, isSig: false, price: "35K", desc: "Matcha kết hợp trà gạo rang", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-4c887d31/photo/98a9df79a8d8e63a.webp" },
     { id: "cacao-hat-de", name: "Cacao Hạt Dẻ", cat: "matcha", isNew: false, isHot: true, isSig: false, price: "35K", desc: "Cacao, syrup hạt dẻ", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-6f5ea35f/photo/aa65ea689d2f70e0.webp" },
 
     { id: "sc-caphe", name: "Sữa Chua Cà Phê", cat: "yogurt", isNew: false, isHot: false, isSig: false, price: "25K", desc: "Sữa chua, cà phê phin, sữa đặc", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-9401df23/photo/dd0869a49996d544.webp" },
@@ -103,14 +100,14 @@
       id: "new",
       shortLabel: "Mới T12",
       title: "Mới Lên Menu · Mùa Đông",
-      desc: "Biscoff, Cold Brew phiên bản nóng và Mây Chanh mới lên menu tháng 12.",
+      desc: "Hồng Trà Biscoff, Latte Biscoff và Mây Chanh mới lên menu tháng 12.",
       filter: function (m) { return m.isNew; }
     },
     {
       id: "coldbrew",
       shortLabel: "Cold Brew",
       title: "Cold Brew",
-      desc: "Cà phê ủ lạnh thủ công kết hợp trái cây & hoa. Mùa nào, thức nấy.",
+      desc: "Cà phê ủ lạnh thủ công kết hợp trái cây & hoa. Chọn Nóng/Đá và Size S/M ngay trong từng món.",
       filter: function (m) { return m.cat === "coldbrew"; }
     },
     {
@@ -124,7 +121,7 @@
       id: "phin",
       shortLabel: "Phin & Latte",
       title: "Phin & Latte",
-      desc: "Cà phê phin truyền thống và Latte Biscoff.",
+      desc: "Cà phê phin truyền thống và Latte Biscoff — chọn Nóng/Đá & Size trong món.",
       filter: function (m) { return m.cat === "phin"; }
     },
     {
@@ -184,7 +181,7 @@
 
   const MOOD_PRESETS = {
     fresh: ["yuzu-tinh", "rose-tay", "suong-cam", "bong-buoi"],
-    warm: ["hong-tra-biscoff", "cb-nong-rose-tay", "latte-biscoff", "cacao-hat-de"],
+    warm: ["hong-tra-biscoff", "lam-quat", "rose-tay", "cacao-hat-de"],
     bold: ["phin-muoi", "phin-nau", "bac-xiu", "u-nguyen"],
     nocoffee: ["gao-rang", "hoa-tra", "matcha-latte", "oolong-oi-xoai"]
   };
@@ -455,7 +452,7 @@
     const tags = [];
     if (m.isNew) tags.push('<span class="mini-tag mini-tag--new">Mới</span>');
     if (m.isSig) tags.push('<span class="mini-tag mini-tag--sig">Signature</span>');
-    if (m.isHot && !m.hotOnly) tags.push('<span class="mini-tag mini-tag--hot">Có nóng</span>');
+    if (m.isHot) tags.push('<span class="mini-tag mini-tag--hot">Nóng / Đá</span>');
 
     return (
       '<div class="menu-row" data-open-item="' + esc(m.id) + '" role="button" tabindex="0">' +
@@ -590,15 +587,16 @@
   // --------------------------------------------------------------------------
   // 5. Item Customization Sheet (Lertermer-inspired)
   // --------------------------------------------------------------------------
-  function openItemModal(itemId) {
+  function openItemModal(itemId, defaultTemp) {
     const item = getItemById(itemId);
     if (!item) return;
 
     const isDrink = item.cat !== "bottle" && item.cat !== "topping";
+    const initTemp = (item.isHot && defaultTemp === "Nóng") ? "Nóng" : "Đá";
     draft = {
       item: item,
       sizeIndex: 0,
-      temp: item.hotOnly ? "Nóng" : "Đá",
+      temp: initTemp,
       sweetness: "Bình thường",
       ice: "Bình thường",
       toppings: [],
@@ -633,8 +631,22 @@
     const unitPrice = getDraftUnitPrice();
     const catMeta = CATEGORIES.find(function (c) { return c.id === item.cat; });
     const catLabel = catMeta ? catMeta.shortLabel : "Thực đơn";
+    const displayImg = (draft.temp === "Nóng" && item.hotImg) ? item.hotImg : (item.img || FALLBACK_LOGO);
 
     let optionsHtml = "";
+
+    // Temperature selector (Hot / Cold) right at top when available
+    if (draft.isDrink && item.isHot) {
+      optionsHtml +=
+        '<div>' +
+          '<h4 class="opt-group-title">Nhiệt độ <span class="opt-group-sub">Chọn 1</span></h4>' +
+          '<div class="opt-pills">' +
+            ["Đá", "Nóng"].map(function (t) {
+              return '<button type="button" class="opt-pill ' + (draft.temp === t ? "active" : "") + '" data-draft-temp="' + t + '">' + (t === "Nóng" ? "☕ Nóng" : "🧊 Đá") + '</button>';
+            }).join("") +
+          '</div>' +
+        '</div>';
+    }
 
     // Size selector
     if (item.sizes) {
@@ -653,27 +665,6 @@
             }).join("") +
           '</div>' +
         '</div>';
-    }
-
-    // Temperature selector (Hot / Cold)
-    if (draft.isDrink && item.isHot) {
-      if (item.hotOnly) {
-        optionsHtml +=
-          '<div>' +
-            '<h4 class="opt-group-title">Nhiệt độ</h4>' +
-            '<div class="opt-pills"><span class="opt-pill active">☕ Phục vụ nóng</span></div>' +
-          '</div>';
-      } else {
-        optionsHtml +=
-          '<div>' +
-            '<h4 class="opt-group-title">Nhiệt độ <span class="opt-group-sub">Chọn 1</span></h4>' +
-            '<div class="opt-pills">' +
-              ["Đá", "Nóng"].map(function (t) {
-                return '<button type="button" class="opt-pill ' + (draft.temp === t ? "active" : "") + '" data-draft-temp="' + t + '">' + (t === "Nóng" ? "☕ Nóng" : "🧊 Đá") + '</button>';
-              }).join("") +
-            '</div>' +
-          '</div>';
-      }
     }
 
     // Sweetness selector
@@ -745,7 +736,7 @@
             '<div class="item-hero-price">' + (unitPrice !== null ? formatVnd(unitPrice) : "Đặt trước (báo giá Zalo)") + '</div>' +
           '</div>' +
           '<div class="item-hero-photo">' +
-            '<img src="' + esc(item.img || FALLBACK_LOGO) + '" alt="' + esc(item.name) + '" referrerpolicy="no-referrer" class="' + (item.img ? "" : "menu-thumb--contain") + '" />' +
+            '<img src="' + esc(displayImg) + '" alt="' + esc(item.name) + '" referrerpolicy="no-referrer" class="' + (item.img ? "" : "menu-thumb--contain") + '" />' +
           '</div>' +
         '</div>' +
       '</div>' +
@@ -785,9 +776,9 @@
     }).filter(Boolean);
 
     const optParts = [];
+    if (draft.isDrink && item.isHot) optParts.push(draft.temp);
     if (sizeLabel) optParts.push(sizeLabel);
     if (draft.isDrink) {
-      if (item.isHot || item.hotOnly) optParts.push(draft.temp);
       if (draft.sweetness !== "Bình thường") optParts.push(draft.sweetness);
       if (draft.temp === "Đá" && draft.ice !== "Bình thường") optParts.push(draft.ice);
     }
@@ -802,6 +793,7 @@
       note: (draft.note || "").trim()
     });
 
+    const chosenImg = (draft.temp === "Nóng" && item.hotImg) ? item.hotImg : (item.img || "");
     const existing = cart.find(function (c) { return c.key === sigKey; });
     if (existing) {
       existing.qty += draft.qty;
@@ -810,7 +802,7 @@
         key: sigKey,
         itemId: item.id,
         name: item.name,
-        img: item.img || "",
+        img: chosenImg,
         size: sizeLabel,
         optionsText: optParts.join(" · "),
         toppings: toppingNames,
@@ -1201,7 +1193,7 @@
     if (moodPick) {
       const pickId = moodPick.getAttribute("data-mood-pick");
       closeAllModals();
-      openItemModal(pickId);
+      openItemModal(pickId, currentMood === "warm" ? "Nóng" : "Đá");
       return;
     }
 
