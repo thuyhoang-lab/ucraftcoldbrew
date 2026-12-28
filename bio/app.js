@@ -50,20 +50,20 @@
     { id: "matcha-dau", name: "Matcha Dâu", cat: "matcha", isNew: false, isHot: false, isSig: false, price: "45K", desc: "Matcha Latte kết hợp mứt dâu", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-d9bde64c/photo/edcb83e27430fef2.webp" },
     { id: "matcha-xoai", name: "Matcha Xoài", cat: "matcha", isNew: false, isHot: false, isSig: false, price: "45K", desc: "Matcha Latte kết hợp mứt xoài", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-85b4d044/photo/fa59bbb955364da3.webp" },
     { id: "matcha-chanh-mat", name: "Matcha Chanh Mật", cat: "matcha", isNew: false, isHot: false, isSig: false, price: "45K", desc: "Matcha kết hợp syrup chanh vàng & mật ong", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-aef81aee/photo/98cdcc4260b3ffe4.webp" },
-    { id: "gao-xanh", name: "Gạo Xanh", cat: "matcha", isNew: false, isHot: true, isSig: false, price: "35K", desc: "Matcha kết hợp trà gạo rang", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-4c887d31/photo/98a9df79a8d8e63a.webp" },
-    { id: "cacao-hat-de", name: "Cacao Hạt Dẻ", cat: "matcha", isNew: false, isHot: true, isSig: false, price: "35K", desc: "Cacao, syrup hạt dẻ", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-6f5ea35f/photo/aa65ea689d2f70e0.webp" },
+    { id: "gao-xanh", name: "Gạo Xanh", cat: "matcha", isNew: false, isHot: true, isSig: false, price: "35K", desc: "Matcha kết hợp trà gạo rang", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-0f25a806/photo/c1cb2f155624183a.webp" },
+    { id: "cacao-hat-de", name: "Cacao Hạt Dẻ", cat: "matcha", isNew: false, isHot: true, isSig: false, price: "35K", desc: "Cacao, syrup hạt dẻ", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-0ed809e3/photo/2b1a79a15c6ef1df.webp" },
 
-    { id: "sc-caphe", name: "Sữa Chua Cà Phê", cat: "yogurt", isNew: false, isHot: false, isSig: false, price: "25K", desc: "Sữa chua, cà phê phin, sữa đặc", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-9401df23/photo/dd0869a49996d544.webp" },
-    { id: "sc-dau-tay", name: "Sữa Chua Dâu Tây", cat: "yogurt", isNew: false, isHot: false, isSig: false, price: "25K", desc: "Sữa chua, sữa đặc, mứt dâu tây", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-46ef5961/photo/fc4f5e9867d2c6a9.webp" },
-    { id: "sc-viet-quat", name: "Sữa Chua Việt Quất", cat: "yogurt", isNew: false, isHot: false, isSig: false, price: "25K", desc: "Sữa chua, sữa đặc, mứt việt quất", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-f8470804/photo/08543d09f6528311.webp" },
-    { id: "sc-caramel", name: "Sữa Chua Caramel", cat: "yogurt", isNew: false, isHot: false, isSig: false, price: "25K", desc: "Sữa chua, sữa đặc, sốt caramel", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-6475890f/photo/6305199ea376a325.webp" },
+    { id: "sc-caphe", name: "Sữa Chua Cà Phê", cat: "yogurt", isNew: false, isHot: false, isSig: false, price: "25K", desc: "Sữa chua, cà phê phin, sữa đặc", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-a472fe8a/photo/29868cee0724230c.webp" },
+    { id: "sc-dau-tay", name: "Sữa Chua Dâu Tây", cat: "yogurt", isNew: false, isHot: false, isSig: false, price: "25K", desc: "Sữa chua, sữa đặc, mứt dâu tây", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-967520bb/photo/9855ade467125a61.webp" },
+    { id: "sc-viet-quat", name: "Sữa Chua Việt Quất", cat: "yogurt", isNew: false, isHot: false, isSig: false, price: "25K", desc: "Sữa chua, sữa đặc, mứt việt quất", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-55cb4d75/photo/b36dbb3a521c2b3f.webp" },
+    { id: "sc-caramel", name: "Sữa Chua Caramel", cat: "yogurt", isNew: false, isHot: false, isSig: false, price: "25K", desc: "Sữa chua, sữa đặc, sốt caramel", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-63c842ef/photo/292622e17206ae38.webp" },
 
-    { id: "chai-u-nguyen", name: "Chai Ủ Nguyên (350ml)", cat: "bottle", isNew: false, isHot: false, isSig: false, price: "Đặt trước", desc: "Cold Brew nguyên bản đóng chai thủy tinh", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-8b8c04d1/photo/f65a62bb8f3923e8.webp" },
-    { id: "chai-yuzu-tinh", name: "Chai Yuzu Tỉnh (350ml)", cat: "bottle", isNew: false, isHot: false, isSig: false, price: "Đặt trước", desc: "Cold Brew mix mứt Yuzu đóng chai", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-5c37fa3e/photo/ef76d92f2b315843.webp" },
-    { id: "chai-rose-tay", name: "Chai Rose Tây (350ml)", cat: "bottle", isNew: false, isHot: false, isSig: false, price: "Đặt trước", desc: "Cold Brew mix mứt Dâu tây & Hoa hồng đóng chai", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-7e0cc9cc/photo/b1f4c76b036c6e91.webp" },
-    { id: "chai-lam-quat", name: "Chai Lam Quất (350ml)", cat: "bottle", isNew: false, isHot: false, isSig: false, price: "Đặt trước", desc: "Cold Brew mix mứt Việt Quất đóng chai", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-941a0d54/photo/877355a0dc9eb776.webp" },
-    { id: "chai-bong-buoi", name: "Chai Bòng Bưởi (350ml)", cat: "bottle", isNew: false, isHot: false, isSig: false, price: "Đặt trước", desc: "Cold Brew mix mứt Bưởi Hồng đóng chai", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-7f6556f9/photo/8621c5f2b678791b.webp" },
-    { id: "hu-syrup-chanh", name: "Hũ Syrup Chanh Vàng (450gr)", cat: "bottle", isNew: false, isHot: false, isSig: false, price: "Đặt trước", desc: "Syrup Chanh Vàng ủ thủ công", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-ef435e12/photo/d4a5d61890870815.webp" },
+    { id: "chai-u-nguyen", name: "Chai Ủ Nguyên (350ml)", cat: "bottle", isNew: false, isHot: false, isSig: false, price: "Đặt trước", desc: "Cold Brew nguyên bản đóng chai thủy tinh", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-6c373cdb/photo/1a28789a518ff7d2.webp" },
+    { id: "chai-yuzu-tinh", name: "Chai Yuzu Tỉnh (350ml)", cat: "bottle", isNew: false, isHot: false, isSig: false, price: "Đặt trước", desc: "Cold Brew mix mứt Yuzu đóng chai", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-f84fa0aa/photo/a6dcf3cdb04df833.webp" },
+    { id: "chai-rose-tay", name: "Chai Rose Tây (350ml)", cat: "bottle", isNew: false, isHot: false, isSig: false, price: "Đặt trước", desc: "Cold Brew mix mứt Dâu tây & Hoa hồng đóng chai", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-dbd542cc/photo/f803e65f201e715.webp" },
+    { id: "chai-lam-quat", name: "Chai Lam Quất (350ml)", cat: "bottle", isNew: false, isHot: false, isSig: false, price: "Đặt trước", desc: "Cold Brew mix mứt Việt Quất đóng chai", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-0c812816/photo/b90f52abbd36f7b3.webp" },
+    { id: "chai-bong-buoi", name: "Chai Bòng Bưởi (350ml)", cat: "bottle", isNew: false, isHot: false, isSig: false, price: "Đặt trước", desc: "Cold Brew mix mứt Bưởi Hồng đóng chai", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-be2cbe1a/photo/6b4e3a22107b0944.webp" },
+    { id: "hu-syrup-chanh", name: "Hũ Syrup Chanh Vàng (450gr)", cat: "bottle", isNew: false, isHot: false, isSig: false, price: "Đặt trước", desc: "Syrup Chanh Vàng ủ thủ công", img: "https://huawei-food-cms.grab.com/compressed_webp/items/url-0120ea00/photo/24b7f809d06c68e5.webp" },
 
     { id: "top-tc-3q", name: "Trân châu 3Q (đen / trắng)", cat: "topping", isNew: false, isHot: false, isSig: false, price: "5K", desc: "Topping trân châu 3Q giòn dai", img: "" },
     { id: "top-kem-matcha", name: "Kem Matcha", cat: "topping", isNew: false, isHot: false, isSig: false, price: "12K", desc: "Lớp kem Matcha mịn béo", img: "" },
@@ -1394,6 +1394,15 @@
       renderMenuFeed();
     });
   }
+
+  // Graceful image fallback if any remote photo URL expires
+  document.addEventListener("error", function (ev) {
+    const img = ev.target;
+    if (!img || img.tagName !== "IMG" || img.dataset.fallbackApplied) return;
+    img.dataset.fallbackApplied = "1";
+    img.src = FALLBACK_LOGO;
+    img.classList.add("menu-thumb--contain");
+  }, true);
 
   // Boot
   updateOpenStatus();
